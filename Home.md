@@ -1,6 +1,6 @@
 Welcome to the library-app wiki!
 
-[The first section)(#first-section)
+[The first section](#first-section)
 Then maybe you should consider this:
 if anything happens to them, Starfleet is going to want a full investigation.
 
